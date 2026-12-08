@@ -1,3 +1,0 @@
-# planification
-
-À compléter.
