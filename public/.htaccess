@@ -1,1 +1,9 @@
 # À configurer selon votre serveur Apache.
+RewriteEngine On
+
+# Ne pas réécrire l'URL si le fichier ou dossier existe réellement (CSS, JS, images...)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Tout le reste passe par index.php
+RewriteRule ^ index.php [QSA,L]
